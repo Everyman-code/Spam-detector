@@ -1,0 +1,12 @@
+{
+  "name": "spam-detector-js-only",
+  "version": "1.0.0",
+  "description": "JavaScript-only spam detector with Node backend and browser frontend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "train": "node backend/train.js"
+  },
+  "author": "Ahmed Ali",
+  "license": "MIT"
+}
